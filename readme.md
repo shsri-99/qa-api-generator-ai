@@ -15,3 +15,10 @@ APISynapse is designed to be flexible. You can provide documentation in three wa
 ### Step 3: Choose Your Persona & Generate
 - **cURL:** Get a clean list of endpoints for quick data fetching and smoke tests.
 - **Playwright:** Get a full TypeScript test suite with Positive, Negative, and Edge Case scenarios.
+
+---
+## 🛠️ Local Setup
+1. **Clone:** `git clone https://github.com/shsri-99/qa-api-generator-ai.git`
+2. **Install:** `pip install -r requirements.txt`
+3. **Secrets:** Create a `.env` file with your `GEMINI_API_KEY`.
+4. **Run:** `streamlit run app.py`
